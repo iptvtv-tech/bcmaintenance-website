@@ -21,9 +21,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="BC Maintenance: small electrical jobs in Waterford, priced from your photos. WhatsApp 083 462 7926.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,6 +42,7 @@
     {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "08:00", "closes": "17:00"},
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "16:00"}
   ],
+  "hasMap": "https://g.page/r/CQkl6MwIl1E8EBM",
   "sameAs": ["https://www.facebook.com/Bcmwaterford", "https://g.page/r/CQkl6MwIl1E8EBM"]
 }
 </script>
@@ -65,6 +65,8 @@
 }
 </script>
 <style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/inter-latin.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:500 700;font-display:swap;src:url(/fonts/space-grotesk-latin.woff2) format("woff2")}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1E2227;background:#FAFAF7;line-height:1.5}
@@ -245,7 +247,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
     <h3 class="group" id="sockets-and-switches">Sockets and switches</h3>
     <div class="catalogue">
       <article class="item">
-        <img src="img/services/replace-socket.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/replace-socket.jpg" alt="Plug in a wall socket next to a light switch" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Replace a socket</h4>
           <p class="price">from €60</p>
@@ -254,7 +256,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/replace-switch.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/replace-switch.jpg" alt="Double light switch on a wall" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Replace a light switch</h4>
           <p class="price">from €60</p>
@@ -263,7 +265,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/usb-socket.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/usb-socket.jpg" alt="Socket with built-in USB charging ports" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Swap to a USB socket</h4>
           <p class="price">from €100</p>
@@ -272,7 +274,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/dimmer-switch.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/dimmer-switch.jpg" alt="White rotary dimmer switch" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Fit a dimmer switch</h4>
           <p class="price">from €100</p>
@@ -282,7 +284,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/add-socket.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/add-socket.jpg" alt="Double wall socket on a painted wall" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Add a socket to an existing circuit</h4>
           <p class="price">from €100</p>
@@ -294,7 +296,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
     <h3 class="group" id="lights">Lights</h3>
     <div class="catalogue">
       <article class="item">
-        <img src="img/services/ceiling-light.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/ceiling-light.jpg" alt="Ceiling light fitting lit up in a hallway" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Replace a ceiling light</h4>
           <p class="price">from €75</p>
@@ -303,7 +305,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/pendant-light.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/pendant-light.jpg" alt="Row of green metal pendant lights" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Fit a pendant light</h4>
           <p class="price">from €90</p>
@@ -312,7 +314,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/move-light.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/move-light.jpg" alt="Close-up of a glowing filament light bulb" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Move a light on its existing circuit</h4>
           <p class="price">from €100</p>
@@ -324,7 +326,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
     <h3 class="group" id="appliances-and-tvs">Appliances and TVs</h3>
     <div class="catalogue">
       <article class="item">
-        <img src="img/services/washing-machine.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/washing-machine.jpg" alt="Washing machine fitted in a utility room" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Fit a washing machine or dishwasher</h4>
           <p class="price">from €60</p>
@@ -333,7 +335,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/tv-small.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/tv-small.jpg" alt="Flat-screen TV mounted on a white wall" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Wall-mount a TV up to 44"</h4>
           <p class="price">from €100</p>
@@ -342,7 +344,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/tv-large.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/tv-large.jpg" alt="Large wall-mounted TV above a soundbar" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Wall-mount a TV 45" to 85"</h4>
           <p class="price">from €200</p>
@@ -351,7 +353,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/smart-home.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/smart-home.jpg" alt="Smart security camera, smart speaker and phone" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Smart plugs, bulbs or battery doorbell</h4>
           <p class="price">€60 an hour</p>
@@ -363,7 +365,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
     <h3 class="group" id="pat-testing-and-repairs">PAT testing and repairs</h3>
     <div class="catalogue">
       <article class="item">
-        <img src="img/services/pat-testing.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/pat-testing.jpg" alt="Yellow electrical test meter" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>PAT testing</h4>
           <p class="price">€3 an appliance</p>
@@ -372,7 +374,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
         </div>
       </article>
       <article class="item">
-        <img src="img/services/repairs.jpg" alt="" width="400" height="400" loading="lazy">
+        <img src="img/services/repairs.jpg" alt="Electrician in work gloves holding a stripped cable" width="400" height="400" loading="lazy">
         <div class="body">
           <h4>Electrical repairs and odd jobs</h4>
           <p class="price">€60 an hour</p>
@@ -465,6 +467,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
     <div class="info">
       <h3>Areas</h3>
       <p>Waterford city, Tramore, Dunmore East, Kilmeaden, Portlaw and Ferrybank.</p>
+      <p><a href="https://g.page/r/CQkl6MwIl1E8EBM">Find BC Maintenance on Google Maps</a></p>
       <h3>Hours</h3>
       <p>Monday to Thursday 8am to 5pm<br>Friday 8am to 4pm</p>
     </div>
