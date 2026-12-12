@@ -110,6 +110,24 @@ section.block h2{font-size:clamp(28px,4vw,36px);margin-bottom:24px}
 .prices li span:last-child{white-space:nowrap}
 .prices li.main{font-weight:600}
 @media (max-width:860px){.prices ul:first-child li:last-child{border-bottom:1px solid #EEEEE9}}
+.visit{display:flex;justify-content:space-between;gap:16px;align-items:center;margin:0 0 18px;background:#1E2227;color:#fff;border-radius:12px;padding:16px 22px;font-weight:600}
+.visit strong{color:#F5B700;font-size:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.chips a{border:1px solid #D6D6CF;background:#fff;border-radius:999px;padding:8px 14px;font-size:15px;font-weight:500;text-decoration:none}
+.chips a:hover{border-color:#F5B700}
+h3.group{font-size:22px;margin:28px 0 14px;padding-left:12px;border-left:4px solid #F5B700;scroll-margin-top:90px}
+.catalogue{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.catalogue .item{background:#fff;border:1px solid #E6E6E1;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.catalogue img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;background:#EEEEE9}
+.catalogue .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.catalogue h4{margin:0;font-family:"Space Grotesk",system-ui,sans-serif;font-size:17px;line-height:1.2}
+.catalogue .price{margin:0;font-weight:700;color:#8A6500}
+.catalogue .desc{margin:0;color:#4A5058;font-size:15px}
+.catalogue .credit{margin:0;color:#6B7178;font-size:12px}
+.catalogue .credit a{color:#6B7178}
+.catalogue .ask{margin-top:auto;min-height:42px;font-size:15px;padding:9px 12px}
+@media (max-width:900px){.catalogue{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.catalogue{grid-template-columns:repeat(2,1fr);gap:12px}.catalogue .body{padding:10px 10px 12px}.catalogue h4{font-size:15px}.catalogue .desc{font-size:13px}.catalogue .ask{font-size:14px;padding:8px}}
 .example{margin:20px 0 0;background:#FFF6D6;border:1px solid #F5B700;border-radius:12px;padding:18px 22px;color:#1E2227}
 .example p{margin:0}
 .referral{margin-top:20px;background:#F1F0EA;border-radius:12px;padding:20px 26px}
@@ -168,8 +186,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
     <a href="#top" aria-label="BC Maintenance home"><img src="logo.png" alt="BC Maintenance" width="360" height="179"></a>
     <nav aria-label="Main">
       <a href="#how">How it works</a>
-      <a href="#prices">Prices</a>
-      <a href="#services">Services</a>
+      <a href="#prices">Services and prices</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -216,70 +233,156 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
 
 <section class="block" id="prices">
   <div class="wrap">
-    <h2>Prices</h2>
-    <p class="note">"From" prices for labour. Any parts are listed on your quote before you book.</p>
-    <div class="prices">
-      <ul>
-        <li class="main"><span>Visit, including the first small job</span><span>€60</span></li>
-        <li><span>Replace a socket</span><span>from €60</span></li>
-        <li><span>Replace a light switch</span><span>from €60</span></li>
-        <li><span>Swap to a USB socket</span><span>from €100</span></li>
-        <li><span>Fit a dimmer switch</span><span>from €100</span></li>
-        <li><span>Replace a ceiling light</span><span>from €75</span></li>
-        <li><span>Fit a pendant light</span><span>from €90</span></li>
-        <li><span>Move a light on its existing circuit</span><span>from €100</span></li>
-      </ul>
-      <ul>
-        <li><span>Add a socket to an existing circuit</span><span>from €100</span></li>
-        <li><span>Fit a plug-in washing machine or dishwasher</span><span>from €60</span></li>
-        <li><span>Wall-mount a TV up to 44"</span><span>from €100</span></li>
-        <li><span>Wall-mount a TV 45" to 85"</span><span>from €200</span></li>
-        <li><span>Smart plugs, bulbs or a battery doorbell</span><span>€60 an hour</span></li>
-        <li><span>General repairs and odd jobs</span><span>€60 an hour</span></li>
-        <li><span>PAT testing (€60 minimum visit)</span><span>€3 an appliance</span></li>
-      </ul>
+    <h2 id="services">Services and prices</h2>
+    <p class="note">"From" prices for labour, visit included. Any parts are listed on your quote before you book. Tap a job to send me photos on WhatsApp.</p>
+    <p class="visit"><span>Visit, including the first small job</span><strong>€60</strong></p>
+    <nav class="chips" aria-label="Service groups">
+      <a href="#sockets-and-switches">Sockets and switches</a>
+      <a href="#lights">Lights</a>
+      <a href="#appliances-and-tvs">Appliances and TVs</a>
+      <a href="#pat-testing-and-repairs">PAT testing and repairs</a>
+    </nav>
+    <h3 class="group" id="sockets-and-switches">Sockets and switches</h3>
+    <div class="catalogue">
+      <article class="item">
+        <img src="img/services/replace-socket.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Replace a socket</h4>
+          <p class="price">from €60</p>
+          <p class="desc">Like-for-like swap of a damaged or dated socket.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Replace%20a%20socket.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/replace-switch.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Replace a light switch</h4>
+          <p class="price">from €60</p>
+          <p class="desc">Like-for-like swap of a light switch.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Replace%20a%20light%20switch.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/usb-socket.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Swap to a USB socket</h4>
+          <p class="price">from €100</p>
+          <p class="desc">Standard socket swapped for one with USB charging ports.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Swap%20to%20a%20USB%20socket.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/dimmer-switch.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Fit a dimmer switch</h4>
+          <p class="price">from €100</p>
+          <p class="desc">Light switch swapped for a dimmer.</p>
+          <p class="credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dimmer_Light_Switch.jpg">Paolomarco</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Fit%20a%20dimmer%20switch.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/add-socket.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Add a socket to an existing circuit</h4>
+          <p class="price">from €100</p>
+          <p class="desc">An extra socket added on a circuit you already have.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Add%20a%20socket%20to%20an%20existing%20circuit.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+    </div>
+    <h3 class="group" id="lights">Lights</h3>
+    <div class="catalogue">
+      <article class="item">
+        <img src="img/services/ceiling-light.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Replace a ceiling light</h4>
+          <p class="price">from €75</p>
+          <p class="desc">Old ceiling fitting taken down and a new one fitted. Outdoor lights on existing wiring too.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Replace%20a%20ceiling%20light.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/pendant-light.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Fit a pendant light</h4>
+          <p class="price">from €90</p>
+          <p class="desc">Pendant light fitted in place of your existing fitting.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Fit%20a%20pendant%20light.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/move-light.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Move a light on its existing circuit</h4>
+          <p class="price">from €100</p>
+          <p class="desc">A light moved to a new spot on the same circuit.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Move%20a%20light%20on%20its%20existing%20circuit.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+    </div>
+    <h3 class="group" id="appliances-and-tvs">Appliances and TVs</h3>
+    <div class="catalogue">
+      <article class="item">
+        <img src="img/services/washing-machine.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Fit a washing machine or dishwasher</h4>
+          <p class="price">from €60</p>
+          <p class="desc">Plug-in washing machine, dishwasher or dryer fitted and tested.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Fit%20a%20washing%20machine%20or%20dishwasher.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/tv-small.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Wall-mount a TV up to 44"</h4>
+          <p class="price">from €100</p>
+          <p class="desc">TV mounted on your bracket or mine, cables tidied.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Wall-mount%20a%20TV%20up%20to%2044%22.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/tv-large.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Wall-mount a TV 45" to 85"</h4>
+          <p class="price">from €200</p>
+          <p class="desc">Larger TV mounted, cables tidied.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Wall-mount%20a%20TV%2045%22%20to%2085%22.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/smart-home.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Smart plugs, bulbs or battery doorbell</h4>
+          <p class="price">€60 an hour</p>
+          <p class="desc">Smart plugs, bulbs and battery doorbells set up.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Smart%20plugs%2C%20bulbs%20or%20battery%20doorbell.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+    </div>
+    <h3 class="group" id="pat-testing-and-repairs">PAT testing and repairs</h3>
+    <div class="catalogue">
+      <article class="item">
+        <img src="img/services/pat-testing.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>PAT testing</h4>
+          <p class="price">€3 an appliance</p>
+          <p class="desc">€60 minimum visit. A label on each item and a written record. For shops, cafés, offices and landlords.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20PAT%20testing.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
+      <article class="item">
+        <img src="img/services/repairs.jpg" alt="" width="400" height="400" loading="lazy">
+        <div class="body">
+          <h4>Electrical repairs and odd jobs</h4>
+          <p class="price">€60 an hour</p>
+          <p class="desc">Small electrical repairs: loose fittings, faulty switches, pull cords. Electrical work only.</p>
+          <a class="btn btn-yellow ask" href="https://wa.me/353834627926?text=Hi%2C%20I%27d%20like%20a%20price%20for%3A%20Electrical%20repairs%20and%20odd%20jobs.%20I%27ll%20send%20photos%20and%20my%20Eircode.">Ask on WhatsApp</a>
+        </div>
+      </article>
     </div>
     <div class="example">
       <p><strong>How it adds up.</strong> Every price already includes the visit, so one socket replaced is €60 and one dimmer fitted is €100. Extra jobs on the same visit are added at their menu price: two sockets €120, a socket and a dimmer €160.</p>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="services">
-  <div class="wrap">
-    <h2>What I do</h2>
-    <div class="services">
-      <div class="card accent">
-        <h3>Sockets and switches</h3>
-        <ul>
-          <li>Like-for-like replacements of damaged or dated sockets and switches</li>
-          <li>USB sockets and dimmer switches</li>
-          <li>An extra socket on an existing circuit</li>
-        </ul>
-      </div>
-      <div class="card accent">
-        <h3>Lights</h3>
-        <ul>
-          <li>Ceiling and pendant fittings replaced</li>
-          <li>A light moved on its existing circuit</li>
-          <li>Outdoor lights replaced on their existing wiring</li>
-        </ul>
-      </div>
-      <div class="card accent">
-        <h3>Appliances and TVs</h3>
-        <ul>
-          <li>Plug-in washing machines, dishwashers and dryers fitted</li>
-          <li>TVs wall-mounted up to 85", cables tidied</li>
-          <li>Smart plugs, bulbs and battery doorbells set up</li>
-        </ul>
-      </div>
-      <div class="card accent">
-        <h3>PAT testing and repairs</h3>
-        <ul>
-          <li>PAT testing for shops, cafés, offices and landlords: a label on each item and a written record</li>
-          <li>Small repairs and odd jobs around the house, from loose fittings to pull cords</li>
-        </ul>
-      </div>
     </div>
     <div class="referral">
       <p>New circuits, fuse boards, rewires, EV chargers and electrical certificates need a Safe Electric registered contractor. If your job is one of those, I'll tell you straight away and point you to one.</p>
