@@ -113,6 +113,17 @@ a{color:#1E2227}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
 .hero .small{margin:0;font-size:17px;color:#D9DBDD}
 .hero .small strong{color:#F5B700}
+.guides{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:4px 0 0}
+.guides span{font-size:15px;color:#D9DBDD;margin-right:2px}
+.guides a{color:#fff;border:1px solid #6B7178;border-radius:999px;padding:8px 14px;font-size:15px;font-weight:600;text-decoration:none}
+.guides a:hover{border-color:#F5B700;color:#F5B700}
+.svc-links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 24px}
+.svc-links a{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid #E6E6E1;border-left:4px solid #F5B700;border-radius:12px;padding:16px 18px;text-decoration:none}
+.svc-links a:hover{border-color:#F5B700}
+.svc-links strong{font-family:"Space Grotesk",sans-serif;font-size:18px}
+.svc-links span{color:#4A5058;font-size:15px}
+@media (max-width:760px){.svc-links{grid-template-columns:1fr}}
+.catalogue .desc a{font-weight:600}
 /* sections */
 section.block{padding:64px 0 24px}
 section.block h2{font-size:clamp(28px,4vw,36px);margin-bottom:24px}
@@ -225,6 +236,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
       <a class="btn btn-line" href="tel:+353834627926">Call 083 462 7926</a>
     </div>
     <p class="small"><strong>€60 visit, first small job included.</strong> No separate call-out fee.</p>
+    <nav class="guides" aria-label="Service pages"><span>Service guides:</span><a href="/pat-testing-waterford/">PAT testing</a><a href="/tv-wall-mounting-waterford/">TV wall mounting</a><a href="/light-fitting-waterford/">Light fitting</a></nav>
   </div>
 </section>
 
@@ -256,6 +268,11 @@ footer nav{display:flex;flex-wrap:wrap;gap:16px}
     <h2 id="services">Services and prices</h2>
     <p class="note">"From" prices for labour, visit included. Any parts are listed on your quote before you book. Tap a job to send me photos on WhatsApp.</p>
     <p class="visit"><span>Visit, including the first small job</span><strong>€60</strong></p>
+    <div class="svc-links">
+      <a href="/pat-testing-waterford/"><strong>PAT testing →</strong><span>€3 an appliance. What's tested, how often, and what you get.</span></a>
+      <a href="/tv-wall-mounting-waterford/"><strong>TV wall mounting →</strong><span>From €100. Brackets, plasterboard walls and hiding cables.</span></a>
+      <a href="/light-fitting-waterford/"><strong>Light fitting →</strong><span>From €75. Ceiling, pendant and outdoor lights, and dimmers.</span></a>
+    </div>
     <nav class="chips" aria-label="Service groups">
       <a href="#sockets-and-switches">Sockets and switches</a>
       <a href="#lights">Lights</a>
